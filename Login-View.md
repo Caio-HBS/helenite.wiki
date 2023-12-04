@@ -1,4 +1,4 @@
-## View dedicated to providing a token for authentication.
+View dedicated to providing a token for authentication.
 
 By reaching this endpoint with a valid POST request, the application will respond with a valid token that should be hidden from external sources as it might compromise your account. Please consider using [environment variables](https://en.wikipedia.org/wiki/Environment_variable).
 
