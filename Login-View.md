@@ -7,8 +7,8 @@ View dedicated to providing a token for authentication.
 
 By reaching this endpoint with a valid POST request, the application will respond with a valid token that should be hidden from external sources as it might compromise your account. Please consider using [environment variables](https://en.wikipedia.org/wiki/Environment_variable).
 
-***
 
+***
 
 ### POST Request example using Python 3.10
 
@@ -54,8 +54,10 @@ A valid response is simply a `.json` with a token key and the actual token (gene
 * Please note that tokens have a lifespan of 7 days, after that, they become invalid and will not be accepted by the application;
 
 * Upon logging-out and logging-in, your token will be deleted and then recreated again (also resetting the token lifespan).
+
 ***
-## Example invalid response (invalid credentials)
+
+### Example invalid response (invalid credentials)
 
 ```JSON
 {
