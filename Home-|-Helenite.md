@@ -12,7 +12,7 @@ In this wiki, you'll find a comprehensive documentation covering the application
 
 * [Login View](https://github.com/Caio-HBS/helenite/wiki/Login-View) 
 
-* Logout View
+* [Logout View](https://github.com/Caio-HBS/helenite/wiki/Logout-View)
 
 * Register View
 
