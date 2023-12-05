@@ -10,6 +10,8 @@ By reaching this endpoint with a valid POST request, the application will respon
 
 ***
 
+## Requests
+
 ### POST Request example using Python 3.10
 
 Please note that the address "http://localhost:8000/" represents the base URL for local Django projects and it should be replaced by the final URL provided by the host after the application is deployed.
