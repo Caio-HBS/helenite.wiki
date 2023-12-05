@@ -9,6 +9,9 @@ View dedicated to providing a way to logout of the site, destroying the signed t
 By reaching this endpoint with a valid POST request, the application will respond with a message confirming or denying the request.
 
 ***
+
+## Requests
+
 ### POST Request example using Python 3.10
 
 Please note that the address "http://localhost:8000/" represents the base URL for local Django projects and it should be replaced by the final URL provided by the host after the application is deployed.
@@ -33,7 +36,9 @@ def logout(token):
 token = os.environ.get("TOKEN")
 logout(token=token)
 ```
+
 ***
+
 ### Example valid response
 
 A valid response is simply a .json containing a message confirming the logout:
