@@ -16,14 +16,14 @@ In this wiki, you'll find a comprehensive documentation covering the application
 
 * [Register View](https://github.com/Caio-HBS/helenite/wiki/Register-View)
 
-* Feed View
+* [Feed View](https://github.com/Caio-HBS/helenite/wiki/Feed-View)
 
-* Discover View
+* [Discover View](https://github.com/Caio-HBS/helenite/wiki/Discover-View)
 
-* Search View
+* [Search View](https://github.com/Caio-HBS/helenite/wiki/Search-View)
 
-* Profile Detail View
+* [Profile Detail View](https://github.com/Caio-HBS/helenite/wiki/Profile-Detail-View)
 
-* Change Settings View
+* [Change Settings View](https://github.com/Caio-HBS/helenite/wiki/Change-Settings-View)
 
-* Post View
+* [Post Detail View](https://github.com/Caio-HBS/helenite/wiki/Post-Detail-View)
