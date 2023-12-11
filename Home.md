@@ -14,7 +14,7 @@ In this wiki, you'll find a comprehensive documentation covering the application
 
 * [Logout View](https://github.com/Caio-HBS/helenite/wiki/Logout-View)
 
-* Register View
+* [Register View](https://github.com/Caio-HBS/helenite/wiki/Register-View)
 
 * Feed View
 
