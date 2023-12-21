@@ -6,7 +6,7 @@ Helenite is social media backend project powered by [Django REST Framework](http
 
 Though this repository has a dedicated frontend built from the ground up using [React.JS](https://react.dev/) with the backend in mind, it is also possible to use it as a ready-to-go project for those not interested in having to deal with backend related programming.
 
-In this wiki, you'll find a comprehensive documentation covering the application's API, accompanied by a concise [tutorial]() guiding you through the setup process to run the app seamlessly in the background.
+In this wiki, you'll find a comprehensive documentation covering the application's API, accompanied by a concise [tutorial](https://github.com/Caio-HBS/helenite#usage) guiding you through the setup process to run the app seamlessly in the background.
 
 ## API Endpoints
 
